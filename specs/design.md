@@ -1,12 +1,12 @@
-# GAME NAME — Design
+# DigiPal — Design
 
-> **One line:** what the player does, and why it's fun.
+> **One line:** Look after a friendly pet (a bird by default) that remembers how long you've been away and makes you feel it.
 
 | Status | Size | Players | Stack | Based on |
 |---|---|---|---|---|
-| wip | evening / weekend | solo / hotseat / online | Vanilla JS + canvas | Game A, Game B |
+| Not planned | weekend | solo (maybe online lobby) | Vanilla JS + canvas | Finch, Tamagotchi, Digimon, Sonic Adventure Chao Garden |
 
-**Kill if:** the test that tells you to stop, in one sentence.
+**Kill if:** to decide.
 
 ---
 

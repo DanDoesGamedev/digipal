@@ -1,8 +1,8 @@
 {
-  "title": "New Game",
-  "tag": "Genre · browser",
-  "detail": "One sentence that sells the game on the hub card.",
-  "status": "wip",
+  "title": "DigiPal",
+  "tag": "Pet care · browser",
+  "detail": "A friendly bird you look after. It remembers how long you've been away, and it notices.",
+  "status": "hidden",
   "version": "0.1",
   "order": 100
 }
